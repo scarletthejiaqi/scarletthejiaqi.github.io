@@ -712,8 +712,9 @@ kbd {
   flex: 0 0 auto;
   width: 332px;
   height: 425px;
-  margin-bottom: -20px;
+  margin-bottom: 0;
   transition: transform 0.5s var(--ease);
+  transform-origin: bottom center; /* keeps the base on the card line while tilting */
   will-change: transform;
 }
 

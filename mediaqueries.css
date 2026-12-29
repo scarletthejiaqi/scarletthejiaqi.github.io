@@ -225,7 +225,7 @@
   .hero-portrait {
     width: 250px;
     height: 330px;
-    margin-bottom: -16px;
+    margin-bottom: 0;
   }
 
   .stat {
